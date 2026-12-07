@@ -4,8 +4,8 @@ github.com/aws/constructs-go/constructs/v10 v10.8.1 h1:3v8GKrQxzvAO3FZqtk9W81NAN
 github.com/aws/constructs-go/constructs/v10 v10.8.1/go.mod h1:UK5AwSnhkq3F8CUVRn7bgsm5ntL/kwokzaze8dHBGBI=
 github.com/aws/jsii-runtime-go v1.143.0 h1:vkE6TgcFy1RseVQ7CjJJJ2hMOr5pEIz+scv6DKnLOIE=
 github.com/aws/jsii-runtime-go v1.143.0/go.mod h1:eIuTZFOjGjty4/FplcCbnxlYdb9Zmvu+uNWcLkneeKQ=
-github.com/cdk8s-team/cdk8s-core-go/cdk8s/v2 v2.70.125 h1:d1ypmVZ8oqPUa5FEM4zp9AbO75rZPeYHZ7uY7e9a2Zw=
-github.com/cdk8s-team/cdk8s-core-go/cdk8s/v2 v2.70.125/go.mod h1:RkyU4e3aFV+Hn67wypMeGzHFxjjJ0feKihi4Kv7jgH0=
+github.com/cdk8s-team/cdk8s-core-go/cdk8s/v2 v2.70.130 h1:B7HgWPsuw66CQz/OT+JOqSkVBuG/MDle2JnkoFWOtQs=
+github.com/cdk8s-team/cdk8s-core-go/cdk8s/v2 v2.70.130/go.mod h1:EcPx+6H36IjOAoZsS8cmYFZGarC/7fpnkEaZtOV7gfk=
 github.com/fatih/color v1.19.0 h1:Zp3PiM21/9Ld6FzSKyL5c/BULoe/ONr9KlbYVOfG8+w=
 github.com/fatih/color v1.19.0/go.mod h1:zNk67I0ZUT1bEGsSGyCZYZNrHuTkJJB+r6Q9VuMi0LE=
 github.com/google/go-cmp v0.6.0 h1:ofyhxvXcZhMsU5ulbFiLKl/XBFqE1GSq7atu8tAmTRI=
