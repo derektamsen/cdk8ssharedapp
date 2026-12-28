@@ -2,8 +2,8 @@ github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAw
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/aws/constructs-go/constructs/v10 v10.8.1 h1:3v8GKrQxzvAO3FZqtk9W81NANq3aINvVf/+xFkdNQgc=
 github.com/aws/constructs-go/constructs/v10 v10.8.1/go.mod h1:UK5AwSnhkq3F8CUVRn7bgsm5ntL/kwokzaze8dHBGBI=
-github.com/aws/jsii-runtime-go v1.144.0 h1:6RuracrmZ43xocnCwg7SBJn+gK5Wt7ORFtja+QNx7nU=
-github.com/aws/jsii-runtime-go v1.144.0/go.mod h1:RBclAut6QKTQad8Xfqg0zLKfZ2TQTAlyP/nndiJo8/A=
+github.com/aws/jsii-runtime-go v1.145.0 h1:Fi14W4STr0NDBOm9ZuFP8iFy8PCbODSOO/6Dv5y/HXo=
+github.com/aws/jsii-runtime-go v1.145.0/go.mod h1:RBclAut6QKTQad8Xfqg0zLKfZ2TQTAlyP/nndiJo8/A=
 github.com/cdk8s-team/cdk8s-core-go/cdk8s/v2 v2.70.140 h1:iGCIYTF9p+Tp+JzfKG+3jBYmhz+ve2qQJmDumJa3ipE=
 github.com/cdk8s-team/cdk8s-core-go/cdk8s/v2 v2.70.140/go.mod h1:NcVM5t1TrPwLp4kvCjyBwXfjFI/L3WBMFmsvWI/w8WM=
 github.com/fatih/color v1.19.0 h1:Zp3PiM21/9Ld6FzSKyL5c/BULoe/ONr9KlbYVOfG8+w=
